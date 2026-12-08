@@ -74,3 +74,5 @@ The notebook also includes training/validation loss and accuracy plots, a Seabor
 
 1. **Open in Google Colab:** Click the **Open in Colab** badge at the top of `PotatoChips_Classification.ipynb`.
 2. **Prepare the Dataset:** Upload the dataset to your Google Drive and attach the link accordingly. The dataset is available in Kaggle and can be searched under the name Pepsico Potato Chip Dataset.
+
+## 🎥 Watch the video walkthrough on YouTube: https://youtu.be/nKrhUzxY-go
